@@ -7,6 +7,7 @@ are embedded, so GitHub shows them without loading anything from elsewhere.
     python3 tools/build.py --src ../Portfolio-Train --fonts /tmp/fonts
 
 --src   a checkout of aditya-10012002/Portfolio-Train (screenshots and photos)
+--old   a folder with hero.png and work.png, screenshots of the old Netlify portfolio
 --fonts a folder with ZenKakuGothicNew-{Black,Bold,Medium}.ttf,
         DotGothic16-Regular.ttf and Caveat[wght].ttf (Google Fonts, OFL)
 Needs: fonttools, brotli, ImageMagick (convert).
@@ -20,6 +21,7 @@ from fontTools.varLib import instancer
 ap = argparse.ArgumentParser()
 ap.add_argument("--src", required=True)
 ap.add_argument("--fonts", required=True)
+ap.add_argument("--old", help="folder with hero.png and work.png screenshots of the old portfolio")
 ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "..", "assets"))
 A = ap.parse_args()
 OUT = os.path.abspath(A.out)
@@ -647,6 +649,49 @@ def build_footer():
     s.add('</g>')
     s.save("footer.svg")
 
+# ================================================================= retired line (old portfolio)
+def build_oldline():
+    if not A.old:
+        return
+    W, H = 840, 330
+    s = Svg(W, H, "Retired service: my pre-AI era portfolio from 2023, built with React, Framer Motion and Sanity CMS, "
+                  "still running on Netlify. Two photos show its hero page and its project grid.")
+    s.defs.append(INKF)
+    s.defs.append('<filter id="ps" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".3"/></filter>')
+    OLD = "#5f6f86"
+    s.add(f'<rect x=".75" y=".75" width="{W-1.5}" height="{H-1.5}" rx="12" fill="{PAPER}" stroke="#000" stroke-opacity=".14"/>')
+    s.add(f'<path d="M0,12 A12,12 0 0 1 12,0 H{W-12} A12,12 0 0 1 {W},12 V40 H0Z" fill="{OLD}"/>')
+    s.t(20, 27, "旧線  THE OLD LINE", "zk9", 14, CREAM, extra='letter-spacing="2"')
+    s.t(W - 20, 27, "RETIRED SERVICE · 2023", "dot", 15, CREAM, "end")
+    # two old photos
+    hero = img_data(os.path.join(A.old, "hero.png"), 300, 188, q=80, gravity="center")
+    work = img_data(os.path.join(A.old, "work.png"), 250, 156, q=80, gravity="north")
+    s.add(f'<g transform="rotate(4 330 230)" filter="url(#ps)"><rect x="196" y="146" width="262" height="168" fill="#fff"/>'
+          f'<image x="202" y="152" width="250" height="156" preserveAspectRatio="xMidYMid slice" href="{work}"/></g>')
+    s.add(f'<g transform="rotate(-3 180 160)" filter="url(#ps)"><rect x="24" y="62" width="312" height="200" fill="#fff"/>'
+          f'<image x="30" y="68" width="300" height="188" preserveAspectRatio="xMidYMid slice" href="{hero}"/></g>')
+    s.add('<rect x="150" y="52" width="60" height="16" fill="#f1d98a" opacity=".75" transform="rotate(-6 180 60)"/>')
+    s.t(40, 300, "as it still runs today", "hand", 18, MUTE)
+    # text
+    tx = 486
+    s.t(tx, 86, "Pre-AI era portfolio", "zk9", 27, INK)
+    for j, ln in enumerate(wrap("My first portfolio, built line by line before AI tools wrote code alongside me. "
+                               "Projects and skills came from a Sanity CMS.", "zk5", 14.5, W - tx - 24)):
+        s.t(tx, 116 + j * 21, ln, "zk5", 14.5, "#3d3932")
+    s.add(f'<path d="M{tx},196 H{W-24}" stroke="{MUTE}" stroke-width="1.4" stroke-dasharray="5 5" opacity=".55"/>')
+    s.t(tx, 220, "運賃 FARE", "zk7", 10.5, MUTE, extra='letter-spacing="1.5"')
+    s.t(tx, 242, "React · Framer Motion · SCSS · Sanity", "zk7", 14, INK)
+    s.t(tx, 272, "still running at", "zk5", 12.5, MUTE)
+    s.t(tx, 292, "adityakumarsharma.netlify.app", "dot", 15, OLD)
+    cx, cy = W - 66, 284
+    s.add(f'<g filter="url(#ink)" transform="rotate(-12 {cx} {cy})" opacity=".88">'
+          f'<rect x="{cx-40}" y="{cy-28}" width="80" height="56" rx="6" fill="none" stroke="{GREEN}" stroke-width="2.8"/>'
+          f'<rect x="{cx-35}" y="{cy-23}" width="70" height="46" rx="4" fill="none" stroke="{GREEN}" stroke-width="1"/>')
+    s.t(cx, cy + 2, "保存", "zk9", 18, GREEN, "middle")
+    s.t(cx, cy + 17, "PRESERVED", "dot", 10.5, GREEN, "middle")
+    s.add("</g>")
+    s.save("oldline-portfolio.svg")
+
 
 build_header()
 build_signs()
@@ -658,3 +703,4 @@ build_film()
 build_stamps()
 build_stubs()
 build_footer()
+build_oldline()

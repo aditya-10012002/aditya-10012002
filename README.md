@@ -67,6 +67,14 @@
 
 <p align="center"><sub>SocialBook code: <a href="https://github.com/aditya-10012002/SocialBook_facebook-clone_Frontend">frontend</a> · <a href="https://github.com/aditya-10012002/SocialBook_facebook-clone_API">API</a></sub></p>
 
+<p align="center"><sub>Before this railway, there was an older line. It still runs.</sub></p>
+
+<a href="https://adityakumarsharma.netlify.app/">
+  <img src="assets/oldline-portfolio.svg" width="100%" alt="Retired service: my pre-AI era portfolio from 2023, built with React, Framer Motion, SCSS and a Sanity CMS, still running on Netlify. Photos of its hero page and project grid.">
+</a>
+
+<p align="center"><sub><a href="https://adityakumarsharma.netlify.app/">Visit the old line</a> · <a href="https://github.com/aditya-10012002/portfolio">its code</a></sub></p>
+
 <br>
 
 <img src="assets/station-04.svg" width="100%" alt="Station 4: 機関室, Engine room">
