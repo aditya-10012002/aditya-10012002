@@ -693,6 +693,50 @@ def build_oldline():
     s.save("oldline-portfolio.svg")
 
 
+# ================================================================= research paper (Writing)
+def build_paper():
+    W, H = 840, 252
+    title = "Sentiment Analysis of Tweets during Covid-19 Lockdown in India"
+    s = Svg(W, H, f"Research paper on IEEE Xplore: {title}. ICCCNT 2023, the 14th International Conference on "
+                  "Computing Communication and Networking Technologies, Delhi, 6 to 8 July 2023.")
+    s.defs.append(INKF)
+    NAVY = "#23406e"
+    s.add(f'<rect x=".75" y=".75" width="{W-1.5}" height="{H-1.5}" rx="12" fill="{CREAM}" stroke="#000" stroke-opacity=".14"/>')
+    s.add(f'<path d="M0,12 A12,12 0 0 1 12,0 H{W-12} A12,12 0 0 1 {W},12 V40 H0Z" fill="{NAVY}"/>')
+    s.t(20, 27, "研究  RESEARCH PAPER", "zk9", 14, CREAM, extra='letter-spacing="2"')
+    s.t(W - 20, 27, "IEEE XPLORE · ICCCNT 2023", "dot", 15, CREAM, "end")
+    # tweet bubbles illustration
+    bx, by = 34, 72
+    s.add(f'<rect x="{bx}" y="{by}" width="150" height="130" rx="8" fill="{PAPER}" stroke="{NAVY}" stroke-opacity=".25"/>')
+    for k, (yy, w, col) in enumerate(((84, 104, GREEN), (122, 84, MUTE), (160, 118, RED))):
+        x0 = bx + 14 + (0 if k % 2 == 0 else 18)
+        s.add(f'<rect x="{x0}" y="{yy}" width="{w}" height="24" rx="12" fill="#fff" stroke="{col}" stroke-width="2"/>'
+              f'<path d="M{x0+14},{yy+24} l-4,8 l10,-8" fill="#fff" stroke="{col}" stroke-width="2" stroke-linejoin="round"/>')
+        s.add(f'<circle cx="{x0+14}" cy="{yy+12}" r="5" fill="{col}"/>')
+        s.add(f'<rect x="{x0+26}" y="{yy+9}" width="{w-40}" height="6" rx="3" fill="{col}" opacity=".35"/>')
+    tx = 208
+    lines = wrap(title, "zk9", 22, W - tx - 150)
+    for j, ln in enumerate(lines):
+        s.t(tx, 78 + j * 28, ln, "zk9", 22, INK)
+    y = 78 + len(lines) * 28 + 4
+    s.t(tx, y, "Aditya Kumar Sharma, with Deepanshu Jindal, Yash Kumawat and Manjubala Bisi", "zk5", 13, "#3d3932")
+    for j, ln in enumerate(wrap("How Indians felt about the lockdown, read from their tweets with NLP and ensemble models.",
+                                "zk5", 13.5, W - tx - 150)):
+        s.t(tx, y + 24 + j * 19, ln, "zk5", 13.5, MUTE)
+    s.add(f'<path d="M{tx},{H-48} H{W-24}" stroke="{MUTE}" stroke-width="1.4" stroke-dasharray="5 5" opacity=".55"/>')
+    s.t(tx, H - 24, "ICCCNT 2023 · Delhi · 6–8 July 2023", "zk7", 13, INK)
+    s.t(W - 24, H - 24, "DOI 10.1109/ICCCNT56998.2023.10306581", "dot", 12.5, NAVY, "end")
+    cx, cy = W - 78, 98
+    s.add(f'<g filter="url(#ink)" transform="rotate(-12 {cx} {cy})" opacity=".88">'
+          f'<circle cx="{cx}" cy="{cy}" r="40" fill="none" stroke="{NAVY}" stroke-width="2.8"/>'
+          f'<circle cx="{cx}" cy="{cy}" r="34" fill="none" stroke="{NAVY}" stroke-width="1"/>')
+    s.t(cx, cy - 2, "掲載", "zk9", 18, NAVY, "middle")
+    s.t(cx, cy + 16, "PUBLISHED", "dot", 9.5, NAVY, "middle")
+    s.t(cx, cy + 29, "2023", "dot", 10.5, NAVY, "middle")
+    s.add("</g>")
+    s.save("writing-ieee-paper.svg")
+
+
 build_header()
 build_signs()
 build_facts()
@@ -704,3 +748,4 @@ build_stamps()
 build_stubs()
 build_footer()
 build_oldline()
+build_paper()

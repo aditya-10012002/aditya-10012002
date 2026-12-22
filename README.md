@@ -103,8 +103,12 @@
   <a href="https://medium.com/illumination/life-is-precious-the-biggest-lie-of-the-modern-world-86760878757c"><img src="assets/postcard-life-precious.svg" width="400" alt="Postcard: Life is precious, the biggest lie of the modern world"></a>
 </p>
 
+<a href="https://ieeexplore.ieee.org/document/10306581">
+  <img src="assets/writing-ieee-paper.svg" width="100%" alt="Research paper on IEEE Xplore: Sentiment Analysis of Tweets during Covid-19 Lockdown in India, by Aditya Kumar Sharma with Deepanshu Jindal, Yash Kumawat and Manjubala Bisi. ICCCNT 2023, Delhi.">
+</a>
+
 <p align="center">
-  <sub>Research paper, IEEE Xplore (ICCCNT 2023): <b>Sentiment Analysis of Tweets during Covid-19 Lockdown in India</b></sub><br>
+  <sub><a href="https://ieeexplore.ieee.org/document/10306581">Read the paper on IEEE Xplore</a></sub><br>
   <sub>More on <a href="https://medium.com/@adityakr1001">Medium</a> and on my own blog, <a href="https://looseleaf.adityakr1001.workers.dev">Loose Leaf</a>.</sub>
 </p>
 
