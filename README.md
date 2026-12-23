@@ -62,8 +62,10 @@
 </p>
 <p align="center">
   <a href="https://github.com/aditya-10012002/Nuclei-Segmentation-Using-Stardist"><img src="assets/ticket-nuclei-segmentation.svg" width="400" alt="Nuclei segmentation with StarDist, with tracking and drift correction"></a>
-  <img src="assets/ticket-robotics-in-public.svg" width="400" alt="Next service: learning robotics in public with ROS 2, on YouTube">
+  <a href="https://github.com/aditya-10012002/hikari-downloads"><img src="assets/ticket-hikari.svg" width="400" alt="Hikari: my own photo editor for my travel photos, free to download for Windows and Android"></a>
 </p>
+
+<p align="center"><sub>Hikari's code is private; the <a href="https://github.com/aditya-10012002/hikari-downloads">downloads repo</a> has the Windows and Android builds.</sub></p>
 
 <p align="center"><sub>SocialBook code: <a href="https://github.com/aditya-10012002/SocialBook_facebook-clone_Frontend">frontend</a> · <a href="https://github.com/aditya-10012002/SocialBook_facebook-clone_API">API</a></sub></p>
 

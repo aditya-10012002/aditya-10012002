@@ -413,6 +413,8 @@ TICKETS = [
      "LangChain · ChromaDB · Gemini", "pdf-chat.svg", "shipped"),
     ("0009", "工房 → 細胞", "Nuclei segmentation", "Segments cell nuclei with StarDist, then tracks them and corrects for drift.",
      "Deep learning · imaging", "nuclei.svg", "shipped"),
+    ("0010", "工房 → 写真", "Hikari", "My own photo editor for my travel photos: RAW, masks and presets you try on first.",
+     "Windows · Android · free download", "hikari.jpg", "live"),
     ("NEXT", "工房 → ロボット", "Robotics, in public", "Building on a real robot from day one with ROS 2, and filming the ride for YouTube.",
      "ROS 2 · hardware", "robotics.svg", "soon"),
 ]
