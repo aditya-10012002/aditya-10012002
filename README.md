@@ -45,24 +45,24 @@
 <p align="center"><sub>Every project is a ticket. The stamp says whether it's still running. Tap a ticket to ride.</sub></p>
 
 <p align="center">
-  <a href="https://lightbend.adityakr1001.workers.dev/"><img src="assets/ticket-lightbend.svg" width="400" alt="Lightbend: a black hole and the deep sea, computed live from real physics in the browser"></a>
-  <a href="https://uploadsaathi.in"><img src="assets/ticket-uploadsaathi.svg" width="400" alt="UploadSaathi: resizes photos, signatures and PDFs to the rules of 139 Indian exams"></a>
-</p>
-<p align="center">
-  <a href="https://looseleaf.adityakr1001.workers.dev"><img src="assets/ticket-loose-leaf.svg" width="400" alt="Loose Leaf: a scrapbook-style journal for my writing"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.thedarknorthcompany.crackjlpt.app"><img src="assets/ticket-crack-jlpt.svg" width="400" alt="Crack JLPT: an Android app for kanji by radicals, on Google Play"></a>
-</p>
-<p align="center">
-  <a href="https://socialbook-xu7i.onrender.com/login"><img src="assets/ticket-socialbook.svg" width="400" alt="SocialBook: a full social network built with the MERN stack"></a>
-  <a href="https://github.com/aditya-10012002/PR-Review-AI-Agent"><img src="assets/ticket-pr-review-ai-agent.svg" width="400" alt="PR Review AI Agent: a GitHub App that reviews pull requests by itself"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/aditya-10012002/NewsGenie-AI_News_Tool"><img src="assets/ticket-newsgenie.svg" width="400" alt="NewsGenie: personalised, summarised news"></a>
-  <a href="https://github.com/aditya-10012002/PDF-Chatbot_RAG"><img src="assets/ticket-pdf-chatbot.svg" width="400" alt="PDF chatbot: ask questions of PDFs with retrieval-augmented answers"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/aditya-10012002/Nuclei-Segmentation-Using-Stardist"><img src="assets/ticket-nuclei-segmentation.svg" width="400" alt="Nuclei segmentation with StarDist, with tracking and drift correction"></a>
   <a href="https://github.com/aditya-10012002/hikari-downloads"><img src="assets/ticket-hikari.svg" width="400" alt="Hikari: my own photo editor for my travel photos, free to download for Windows and Android"></a>
+  <a href="https://lightbend.adityakr1001.workers.dev/"><img src="assets/ticket-lightbend.svg" width="400" alt="Lightbend: a black hole and the deep sea, computed live from real physics in the browser"></a>
+</p>
+<p align="center">
+  <a href="https://uploadsaathi.in"><img src="assets/ticket-uploadsaathi.svg" width="400" alt="UploadSaathi: resizes photos, signatures and PDFs to the rules of 139 Indian exams"></a>
+  <a href="https://looseleaf.adityakr1001.workers.dev"><img src="assets/ticket-loose-leaf.svg" width="400" alt="Loose Leaf: a scrapbook-style journal for my writing"></a>
+</p>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.thedarknorthcompany.crackjlpt.app"><img src="assets/ticket-crack-jlpt.svg" width="400" alt="Crack JLPT: an Android app for kanji by radicals, on Google Play"></a>
+  <a href="https://socialbook-xu7i.onrender.com/login"><img src="assets/ticket-socialbook.svg" width="400" alt="SocialBook: a full social network built with the MERN stack"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aditya-10012002/PR-Review-AI-Agent"><img src="assets/ticket-pr-review-ai-agent.svg" width="400" alt="PR Review AI Agent: a GitHub App that reviews pull requests by itself"></a>
+  <a href="https://github.com/aditya-10012002/NewsGenie-AI_News_Tool"><img src="assets/ticket-newsgenie.svg" width="400" alt="NewsGenie: personalised, summarised news"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aditya-10012002/PDF-Chatbot_RAG"><img src="assets/ticket-pdf-chatbot.svg" width="400" alt="PDF chatbot: ask questions of PDFs with retrieval-augmented answers"></a>
+  <a href="https://github.com/aditya-10012002/Nuclei-Segmentation-Using-Stardist"><img src="assets/ticket-nuclei-segmentation.svg" width="400" alt="Nuclei segmentation with StarDist, with tracking and drift correction"></a>
 </p>
 
 <p align="center"><sub>Hikari's code is private; the <a href="https://github.com/aditya-10012002/hikari-downloads">downloads repo</a> has the Windows and Android builds.</sub></p>
