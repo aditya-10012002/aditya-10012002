@@ -415,6 +415,8 @@ TICKETS = [
      "Deep learning · imaging", "nuclei.svg", "shipped"),
     ("0010", "工房 → 写真", "Hikari", "My own photo editor for my travel photos: RAW, masks and presets you try on first.",
      "Windows · Android · free download", "hikari.jpg", "live"),
+    ("0011", "工房 → 本", "Obi", "A Japanese story reader with 70 books, from N5 to N1. Tap a word or open a sentence for its meaning.",
+     "Windows · Android · free download", "obi.jpg", "live"),
     ("NEXT", "工房 → ロボット", "Robotics, in public", "Building on a real robot from day one with ROS 2, and filming the ride for YouTube.",
      "ROS 2 · hardware", "robotics.svg", "soon"),
 ]
